@@ -1,0 +1,3 @@
+yahoo_fin
+requests
+google-adk==1.14.0
